@@ -5,10 +5,10 @@ namespace Backend.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
+    [Authorize(Roles ="User")]
     public class UserController:ControllerBase
     {
-        [HttpGet("user")]
-        [Authorize(Roles = "User")]
+        [HttpGet("data")]
         public IActionResult GetUserData()
         {
             return Ok("This is user data.");

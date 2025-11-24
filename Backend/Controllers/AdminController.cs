@@ -7,7 +7,7 @@ namespace Backend.Controllers
     [Route("api/[controller]")]
     public class AdminController : ControllerBase
     {
-        [HttpGet("admin")]
+        [HttpGet("data")]
         [Authorize(Roles = "Admin")]
         public IActionResult GetAdminData()
         {
